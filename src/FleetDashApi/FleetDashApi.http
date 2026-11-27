@@ -1,0 +1,6 @@
+@FleetDashApi_HostAddress = http://localhost:5068
+
+GET {{FleetDashApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

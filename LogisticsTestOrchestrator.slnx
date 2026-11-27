@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FleetDashApi/FleetDashApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FleetDash.ApiTests/FleetDash.ApiTests.csproj" />
+  </Folder>
+</Solution>

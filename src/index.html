@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> FleetDash - Fleet Management </title>
+        <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="login-page">
+        <div class="login-container">
+            <h1>FleetDash</h1>
+            <p class="subtitle">Fleet Management Portal</p>
+
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" name="username" id="username" placeholder="Enter username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" name="password" id="password" placeholder="Enter password" required>
+                </div>
+
+                <button type="submit" id="login-button">Sign In</button>
+
+                <p id="login-error" class="error-message" hidden>Invalid username or password</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Main app hidden unitl login --> 
+        <div id="main-app" hidden>
+            <!-- Top Bar -->
+            <header id="top-bar">
+                <h1>FleetDash</h1>
+                <div class="user-info">
+                    <span id="current-user">Dispatcher</span>
+                    <button id="logout-button">Logout</button>
+                </div>
+            </header>
+
+            <!-- Left Sidebar: Navigation + Filters -->
+            <aside id="left-sidebar">
+                <nav>
+                    <button class="nav-icon" data-page="dashboard">Dashboard</button>
+                    <button class="nav-icon" data-page="routes">Routes</button>
+                    <button class="nav-icon" data-page="reports">Reports</button>
+                    <button class="nav-icon" data-page="profile">Profile</button>
+                </nav>
+
+                <div class="filters">
+                    <h3>Filters</h3>
+                    
+                    <label for="filter-status">Status</label>
+                    <select id="filter-status">
+                        <option value="all">All</option>
+                        <option value="in-transit">In Transit</option>
+                        <option value="idle">Idle</option>
+                        <option value="maintenance">Maintenance</option>
+                    </select>
+
+                    <label for="filter-route">Route</label>
+                    <select id="filter-route">
+                        <option value="all">All Routes</option>
+                        <option value="I-55 North">I-55 North</option>
+                        <option value="I-90 East">I-90 East</option>
+                        <option value="I-70 West">I-70 West</option>
+                    </select>
+
+                    <label for="filter-destination">Destination</label>
+                    <select id="filter-destination">
+                        <option value="all">All Destinations</option>
+                        <option value="Chicago">Chicago</option>
+                        <option value="St. Louis">St. Louis</option>
+                        <option value="Memphis">Memphis</option>
+                    </select>
+                </div>
+            </aside>
+
+            <!-- Center: Map Area -->
+            <main id="map-area">
+                <p class="placeholder" id="map-placeholder">Map loads here</p>
+                <div id="map-markers">
+                    <!-- empty container for javascript to inject truck markeres-->
+                </div>
+            </main>
+
+            <!-- Right Sidebar: Vehicle List -->
+            <aside id="right-sidebar">
+                <h2>Fleet Vehicles</h2>
+                <div id="vehicle-list">
+                    <!-- empty container for Vehicle rows added by JavaScript -->
+                </div>
+            </aside>
+
+        </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
