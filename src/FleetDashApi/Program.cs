@@ -102,8 +102,7 @@ Console.WriteLine($"📝 Log Level: {settings.Logging.Level}");
 using (var scope = app.Services.CreateScope())
 {
     var dbContext = scope.ServiceProvider.GetRequiredService<FleetDbContext>();
-    dbContext.Database.EnsureCreated(); // Creates database + tables + seeds data
-    Console.WriteLine($"✅ Database initialized with {dbContext.FleetVehicles.Count()} vehicles");
+    dbContext.Database.Migrate(); // Apply any pending migrations
 }
 
 // ================================================================

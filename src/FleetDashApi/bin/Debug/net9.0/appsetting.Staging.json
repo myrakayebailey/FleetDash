@@ -1,9 +1,0 @@
-
-{
-  "Environment": "staging",
-  "ApiBaseUrl": "https://staging-api.logistics.com",
-
-  "Logging": {
-    "Level": "Information" 
-  }
-}

@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# .NET build output
+bin/
+obj/
+
+# Local SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# IDE files
+.vs/
