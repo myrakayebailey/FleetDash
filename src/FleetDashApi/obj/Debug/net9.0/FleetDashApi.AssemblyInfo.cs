@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FleetDashApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+898000c83772e1c0cb1a293efb5009bc6dc252ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("FleetDashApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FleetDashApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

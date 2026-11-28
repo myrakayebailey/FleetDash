@@ -3906,11 +3906,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/myra/Documents/dev/logistics-test-orchestrator/src/FleetDashApi/FleetDashApi.csproj",
+      "projectUniqueName": "/Users/myra/Documents/dev/FleetDash/src/FleetDashApi/FleetDashApi.csproj",
       "projectName": "FleetDashApi",
-      "projectPath": "/Users/myra/Documents/dev/logistics-test-orchestrator/src/FleetDashApi/FleetDashApi.csproj",
+      "projectPath": "/Users/myra/Documents/dev/FleetDash/src/FleetDashApi/FleetDashApi.csproj",
       "packagesPath": "/Users/myra/.nuget/packages/",
-      "outputPath": "/Users/myra/Documents/dev/logistics-test-orchestrator/src/FleetDashApi/obj/",
+      "outputPath": "/Users/myra/Documents/dev/FleetDash/src/FleetDashApi/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/myra/.nuget/NuGet/NuGet.Config"

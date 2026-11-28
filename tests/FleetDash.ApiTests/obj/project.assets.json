@@ -1377,11 +1377,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/myra/Documents/dev/logistics-test-orchestrator/tests/FleetDash.ApiTests/FleetDash.ApiTests.csproj",
+      "projectUniqueName": "/Users/myra/Documents/dev/FleetDash/tests/FleetDash.ApiTests/FleetDash.ApiTests.csproj",
       "projectName": "FleetDash.ApiTests",
-      "projectPath": "/Users/myra/Documents/dev/logistics-test-orchestrator/tests/FleetDash.ApiTests/FleetDash.ApiTests.csproj",
+      "projectPath": "/Users/myra/Documents/dev/FleetDash/tests/FleetDash.ApiTests/FleetDash.ApiTests.csproj",
       "packagesPath": "/Users/myra/.nuget/packages/",
-      "outputPath": "/Users/myra/Documents/dev/logistics-test-orchestrator/tests/FleetDash.ApiTests/obj/",
+      "outputPath": "/Users/myra/Documents/dev/FleetDash/tests/FleetDash.ApiTests/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/myra/.nuget/NuGet/NuGet.Config"
